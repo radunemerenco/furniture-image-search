@@ -1,0 +1,104 @@
+{
+  "testCases": [
+    {
+      "id": "test-001",
+      "description": "A modern wooden desk in a home office setting, clean lines, light wood",
+      "imageSource": "Photo of a standalone modern desk with clean lines, light oak wood, minimal styling. Source from Unsplash or Pexels searching 'modern wood desk'.",
+      "expectedCategory": "Desks",
+      "expectedType": "Computer Desk",
+      "expectedKeywords": ["modern", "oak", "desk"],
+      "difficulty": "easy",
+      "notes": "Straightforward single-item photo. Should reliably match Desks category."
+    },
+    {
+      "id": "test-002",
+      "description": "A brown leather chesterfield sofa in a living room",
+      "imageSource": "Photo of a classic tufted brown leather chesterfield sofa. Source from Unsplash or Pexels searching 'chesterfield sofa leather'.",
+      "expectedCategory": "Sofas",
+      "expectedType": "Chesterfield Sofa",
+      "expectedKeywords": ["leather", "chesterfield", "sofa"],
+      "difficulty": "easy",
+      "notes": "Distinctive style should make type detection reliable."
+    },
+    {
+      "id": "test-003",
+      "description": "A minimalist white platform bed with simple frame",
+      "imageSource": "Photo of a low-profile white platform bed with clean lines. Source from Unsplash or Pexels searching 'minimalist platform bed white'.",
+      "expectedCategory": "Beds",
+      "expectedType": "Platform Bed",
+      "expectedKeywords": ["minimalist", "white", "bed"],
+      "difficulty": "easy",
+      "notes": "Clear bed image. Tests whether AI can distinguish platform from other bed types."
+    },
+    {
+      "id": "test-004",
+      "description": "A round glass coffee table with metal legs",
+      "imageSource": "Photo of a round glass-top coffee table with thin metal legs. Source from Unsplash or Pexels searching 'round glass coffee table'.",
+      "expectedCategory": "Coffee Tables",
+      "expectedType": "Round Coffee Table",
+      "expectedKeywords": ["glass", "metal", "round"],
+      "difficulty": "easy",
+      "notes": "Tests material and shape detection. Glass + metal is distinctive."
+    },
+    {
+      "id": "test-005",
+      "description": "A wooden dining chair at a table, seen from the side",
+      "imageSource": "Photo of a simple wooden dining chair, possibly at a dining table. Source from Unsplash or Pexels searching 'wooden dining chair'.",
+      "expectedCategory": "Chairs",
+      "expectedType": "Dining Chair",
+      "expectedKeywords": ["wood", "dining", "chair"],
+      "difficulty": "medium",
+      "notes": "Chair at a table could confuse the system -- might detect the table instead. Tests object selection."
+    },
+    {
+      "id": "test-006",
+      "description": "A tall wooden bookshelf filled with books against a wall",
+      "imageSource": "Photo of a floor-to-ceiling wooden bookshelf. Source from Unsplash or Pexels searching 'tall bookshelf wood'.",
+      "expectedCategory": "Bookshelves",
+      "expectedType": "Tall Bookshelf",
+      "expectedKeywords": ["tall", "wood", "bookshelf"],
+      "difficulty": "medium",
+      "notes": "Bookshelf with books might be partially occluded. Tests whether AI focuses on the furniture."
+    },
+    {
+      "id": "test-007",
+      "description": "A mid-century modern floor lamp with brass finish",
+      "imageSource": "Photo of an arched or tripod floor lamp with brass/gold finish. Source from Unsplash or Pexels searching 'mid century floor lamp brass'.",
+      "expectedCategory": "Lighting",
+      "expectedType": "Floor Lamp",
+      "expectedKeywords": ["mid-century", "metal", "lamp"],
+      "difficulty": "medium",
+      "notes": "Lighting is different from typical furniture. Tests category breadth."
+    },
+    {
+      "id": "test-008",
+      "description": "A living room scene with a sofa, coffee table, and floor lamp",
+      "imageSource": "Photo of a living room with multiple furniture pieces visible. Source from Unsplash or Pexels searching 'living room furniture'.",
+      "expectedCategory": "Sofas",
+      "expectedType": "Sectional Sofa",
+      "expectedKeywords": ["sofa", "modern", "living room"],
+      "difficulty": "hard",
+      "notes": "Multiple furniture items in frame. Tests whether AI selects the most prominent item (likely the sofa). Category and type are approximate."
+    },
+    {
+      "id": "test-009",
+      "description": "A rustic farmhouse dining table seen from an overhead angle",
+      "imageSource": "Photo of a large wooden dining table shot from above, showing the tabletop. Source from Unsplash or Pexels searching 'dining table overhead farmhouse'.",
+      "expectedCategory": "Tables",
+      "expectedType": "Dining Table",
+      "expectedKeywords": ["rustic", "wood", "dining"],
+      "difficulty": "hard",
+      "notes": "Overhead angle is unusual -- AI may struggle to identify it as a table. Tests angle robustness."
+    },
+    {
+      "id": "test-010",
+      "description": "A velvet tufted ottoman used as a coffee table",
+      "imageSource": "Photo of a large tufted velvet ottoman with a tray on top, functioning as a coffee table. Source from Unsplash or Pexels searching 'velvet ottoman coffee table'.",
+      "expectedCategory": "Ottomans",
+      "expectedType": "Tufted Ottoman",
+      "expectedKeywords": ["velvet", "tufted", "ottoman"],
+      "difficulty": "hard",
+      "notes": "Ambiguous -- could be classified as Ottoman or Coffee Table. Tests handling of dual-purpose furniture."
+    }
+  ]
+}

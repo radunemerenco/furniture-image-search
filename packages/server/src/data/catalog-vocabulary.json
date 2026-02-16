@@ -1,0 +1,38 @@
+{
+  "categories": [
+    "Beds", "Benches", "Bookshelves", "Cabinets", "Chairs",
+    "Coffee Tables", "Desks", "Dressers", "Lighting", "Nightstands",
+    "Ottomans", "Sofas", "TV Stands", "Tables", "Wardrobes"
+  ],
+  "typesByCategory": {
+    "Beds": ["Bunk Bed", "Canopy Bed", "Daybed", "Murphy Bed", "Platform Bed", "Storage Bed"],
+    "Benches": ["Dining Bench", "Entryway Bench", "Garden Bench", "Storage Bench"],
+    "Bookshelves": ["Cube Shelf", "Ladder Shelf", "Tall Bookshelf", "Wide Bookshelf"],
+    "Cabinets": ["Bar Cabinet", "Filing Cabinet", "Storage Cabinet", "Wall Cabinet"],
+    "Chairs": ["Accent Chair", "Armchair", "Dining Chair", "Office Chair", "Recliner", "Rocking Chair"],
+    "Coffee Tables": ["Lift-Top Coffee Table", "Nesting Coffee Table", "Ottoman Coffee Table", "Round Coffee Table"],
+    "Desks": ["Computer Desk", "Executive Desk", "L-Shaped Desk", "Standing Desk", "Writing Desk"],
+    "Dressers": ["Double Dresser", "Gentleman's Chest", "Tall Dresser", "Wide Dresser"],
+    "Lighting": ["Chandelier", "Desk Lamp", "Floor Lamp", "Pendant Light", "Table Lamp", "Wall Sconce"],
+    "Nightstands": ["Open Shelf Nightstand", "Single Drawer Nightstand", "Two Drawer Nightstand"],
+    "Ottomans": ["Bench Ottoman", "Pouf", "Storage Ottoman", "Tufted Ottoman"],
+    "Sofas": ["Chesterfield Sofa", "Futon", "Loveseat", "Sectional Sofa", "Sleeper Sofa"],
+    "TV Stands": ["Corner TV Stand", "Floating TV Stand", "Low Profile TV Stand", "Media Console"],
+    "Tables": ["Console Table", "Dining Table", "End Table", "Extendable Table", "Side Table"],
+    "Wardrobes": ["Armoire", "Corner Wardrobe", "Open Wardrobe", "Sliding Door Wardrobe"]
+  },
+  "styles": [
+    "Art Deco", "Bohemian", "Classic", "Contemporary", "Farmhouse",
+    "Industrial", "Mid-Century", "Minimalist", "Modern", "Rustic",
+    "Scandinavian", "Traditional"
+  ],
+  "materials": [
+    "birch", "cherry", "glass", "leather", "linen", "mahogany",
+    "maple", "marble", "metal", "oak", "pine", "teak", "velvet", "walnut"
+  ],
+  "colors": [
+    "Beige", "Black", "Brown", "Charcoal", "Cream", "Espresso",
+    "Forest Green", "Gray", "Ivory", "Natural", "Navy", "Slate",
+    "Taupe", "White"
+  ]
+}
